@@ -1,0 +1,23 @@
+.hero {
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.4);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: gold;
+  cursor: pointer;
+}

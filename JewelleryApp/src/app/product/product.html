@@ -1,0 +1,11 @@
+<section class="products">
+  <h2>Featured Collection</h2>
+
+  <div class="grid">
+    <div class="card" *ngFor="let item of products">
+      <img [src]="item.image" />
+      <h3>{{item.name}}</h3>
+      <p>{{item.price}}</p>
+    </div>
+  </div>
+</section>
